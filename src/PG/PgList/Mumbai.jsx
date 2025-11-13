@@ -1,0 +1,145 @@
+import React from "react";
+import ImageWithSkeleton from "../../components/ImageWithSkeleton";
+import { useRevealOnScroll } from "../../hooks/useRevealOnScroll";
+import { FaStar, FaStarHalfAlt, FaRegHeart, FaMale, FaFemale } from "react-icons/fa";
+import Filter from "./Filter";
+
+
+const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
+  const pgList = [
+    {
+      id: 1,
+      name: "vaishali varadkar",
+      location: "19/1923,Nalanda Chs,Mhada, Vanrai Colony, Goregaon East Mumbai 400065",
+      price: 11000,
+      gender: "female",
+      interested: 12,
+      rating: 4.2,
+      img: "img/properties/1/1d4f0757fdb86d5f.jpg",
+    },
+    {
+      id: 2,
+      name: "OnkarPG",
+      location: "Onkar, Shivdham Sankul, Near Oberoi Mall, Dindoshi Road, Goregoan East",
+      price: 10000,
+      gender: "male",
+      interested: 18,
+      rating: 4.4,
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+    },
+    {
+      id: 3,
+      name: "Deepak Gandhi",
+      location: "Bunglow No 113 Saket SVP Nagar Mhada Layout Janki Devi School Road Andheri",
+      price: 12000,
+      gender: "female",
+      interested: 6,
+      rating: 4.6,
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+    },
+    {
+      id: 4,
+      name: "Rassaz Castle",
+      location: "B Rassaz Castle Malpadingri no 1 Ansheri east Mumbai 400093",
+      price: 13500,
+      gender: "male",
+      interested: 9,
+      rating: 4.1,
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+    },
+    {
+      id: 5,
+      name: "Zolo Everest",
+      location: "C-3/303 Lok everest J S D road Mulund West , Maharashtra, 400080",
+      price: 9500,
+      gender: "male",
+      interested: 5,
+      rating: 3.9,
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+    }
+  ];
+
+  const [sortOrder, setSortOrder] = React.useState('asc');
+  const [minRating, setMinRating] = React.useState(0);
+  const [priceRange, setPriceRange] = React.useState(20000);
+  const maxPrice = 20000;
+
+  const filtered = pgList
+    .filter(pg => pg.price <= priceRange && pg.rating >= minRating)
+    .sort((a,b) => sortOrder === 'asc' ? a.price - b.price : b.price - a.price);
+
+  useRevealOnScroll();
+
+  return (
+    <div className="px-4 sm:px-6 md:px-20 pb-16 md:pb-20 text-gray-800 animate-fade-in">
+      {/* Breadcrumb */}
+      <div className="text-sm text-gray-600 mb-4">
+        <button onClick={onHome} className="hover:text-emerald-600">Home</button>
+        <span className="px-2">/</span>
+        <button onClick={()=> onSelectCity && onSelectCity('Mumbai')} className="text-gray-800">Mumbai</button>
+      </div>
+     <Filter 
+        sortOrder={sortOrder} setSortOrder={setSortOrder}
+        minRating={minRating} setMinRating={setMinRating}
+        priceRange={priceRange} setPriceRange={setPriceRange}
+        maxPrice={maxPrice}
+      />
+
+      {/* PG List */}
+      <div className="flex flex-col items-center gap-6 sm:gap-8">
+        {filtered.map((pg, idx) => (
+          <div
+            key={pg.id}
+            className="group flex flex-col md:flex-row items-center justify-between w-full max-w-4xl border rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 bg-white/90 animate-fade-in-up tilt-hover gradient-border shine-on-hover reveal-on-scroll"
+            style={{ animationDelay: `${idx * 60}ms` }}
+          >
+            {/* Image */}
+            <ImageWithSkeleton
+              src={pg.img}
+              alt={pg.name}
+              className="w-full md:w-1/3 h-48 p-4 sm:p-5"
+              imgClassName="w-full h-full object-cover rounded-t-lg md:rounded-l-lg md:rounded-t-none transition-transform duration-300 group-hover:scale-[1.02]"
+            />
+
+            {/* Details */}
+            <div className="flex flex-col md:flex-row justify-between items-center w-full md:w-2/3 px-4 sm:px-6 py-4">
+              <div className="text-left">
+                <div className="flex items-center text-emerald-500 mb-2">
+                  <FaStar /><FaStar /><FaStar /><FaStar /><FaStarHalfAlt />
+                </div>
+                <h3 className="font-semibold text-xl">{pg.name}</h3>
+                <p className="text-gray-600 capitalize text-sm sm:text-base">{pg.location}</p>
+                <div className="flex items-center gap-2 mt-2">
+                  {pg.gender === "male" ? (
+                    <FaMale className="text-emerald-500" />
+                  ) : (
+                    <FaFemale className="text-orange-500" />
+                  )}
+                  <span className="font-bold text-lg">
+                    Rs {pg.price}/-
+                  </span>
+                  <span className="text-gray-600"> per month</span>
+                </div>
+              </div>
+
+              {/* Right Side */}
+              <div className="flex flex-col items-center mt-4 md:mt-0">
+                <div className="flex items-center text-red-500 gap-1">
+                   <FaRegHeart />
+                  <span className="text-gray-700 text-sm">{pg.interested} interested</span>
+                </div>
+            <button
+                 onClick={() => onViewPG(pg)} 
+                className="bg-emerald-500 text-white px-6 py-2 rounded mt-4 hover:bg-emerald-600 transition-colors">
+                  View
+                </button>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Mumbai;

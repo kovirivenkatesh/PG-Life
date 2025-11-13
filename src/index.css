@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animations and utility classes for subtle effects */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(16px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slide-down {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 600ms ease-out both;
+}
+
+.animate-slide-up {
+  animation: slide-up 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-slide-down {
+  animation: slide-down 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Advanced animations */
+@keyframes fade-in-up {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes shadow-pulse {
+  0%, 100% { box-shadow: 0 10px 20px rgba(16,185,129,0.08); }
+  50% { box-shadow: 0 14px 28px rgba(16,185,129,0.18); }
+}
+
+@keyframes shine {
+  0% { transform: translateX(-150%); }
+  100% { transform: translateX(150%); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hover-shadow-pulse:hover {
+  animation: shadow-pulse 1200ms ease-in-out both;
+}
+
+.shine-on-hover {
+  position: relative;
+  overflow: hidden;
+}
+.shine-on-hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-150%);
+  background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.25) 50%, transparent 100%);
+}
+.shine-on-hover:hover::after {
+  animation: shine 900ms ease-out;
+}
+
+/* Scroll reveal */
+.reveal-on-scroll { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms ease; }
+.reveal-on-scroll.revealed { opacity: 1; transform: translateY(0); }
+
+/* Gradient border helper */
+.gradient-border {
+  position: relative;
+}
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #34d399, #60a5fa);
+}
+
+/* Smooth perspective hover */
+.tilt-hover {
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+.tilt-hover:hover {
+  transform: translateY(-2px) scale(1.01) perspective(1000px) rotateX(0.5deg) rotateY(-0.5deg);
+}
+
+/* Glass effect helper */
+.glass {
+  background: rgba(255, 255, 255, 0.65);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
