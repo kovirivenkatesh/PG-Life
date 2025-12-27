@@ -2,7 +2,10 @@ import React, { useEffect, useState } from "react";
 import Navbar from "./Account/Navbar";
 import Login from "./Account/Login";
 import Signup from "./Account/Signup";
+<<<<<<< HEAD
 import logo from "../assets/img/logo.png";
+=======
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
 
 const Header = ({ onHome, onSelectCity }) => {
   const [scrolled, setScrolled] = useState(false);
@@ -38,7 +41,11 @@ const Header = ({ onHome, onSelectCity }) => {
       <header className={`fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 sm:px-6 md:px-10 py-3 md:py-4 bg-white/95 backdrop-blur-md glass transition-all duration-300 ${scrolled ? 'shadow-lg' : 'shadow-md'}`}>
         {/* Logo */}
         <button onClick={onHome} className="flex items-center space-x-2 focus:outline-none group">
+<<<<<<< HEAD
           <img src={logo} alt="Logo" className="h-8 sm:h-9 md:h-10 w-auto animate-fade-in transition-transform duration-300 group-hover:scale-105" />
+=======
+          <img src="/img/logo.png" alt="Logo" className="h-8 sm:h-9 md:h-10 w-auto animate-fade-in transition-transform duration-300 group-hover:scale-105" />
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
         </button>
         {/* Navbar Buttons */}
         <Navbar onOpenLogin={openLogin} onOpenSignup={openSignup} />

@@ -4,11 +4,14 @@ import { useRevealOnScroll } from "../../hooks/useRevealOnScroll";
 import { FaStar, FaStarHalfAlt, FaRegHeart, FaMale, FaFemale } from "react-icons/fa";
 import Filter from "./Filter";
 
+<<<<<<< HEAD
 import propertyImg1 from "../../assets/img/properties/1/1d4f0757fdb86d5f.jpg";
 import propertyImg2 from "../../assets/img/properties/2/1dcfc57947b5c712.jpg";
 import propertyImg3 from "../../assets/img/properties/1/46ebbb537aa9fb0a.jpg";
 import propertyImg4 from "../../assets/img/properties/2/1dcfc57947b5c712.jpg";
 import propertyImg5 from "../../assets/img/properties/1/46ebbb537aa9fb0a.jpg";
+=======
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
 
 
 const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
@@ -21,7 +24,11 @@ const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
       gender: "male",
       interested: 4,
       rating: 4.0,
+<<<<<<< HEAD
       img: propertyImg1,
+=======
+      img: "img/properties/1/1d4f0757fdb86d5f.jpg",
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 2,
@@ -31,7 +38,11 @@ const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
       gender: "male",
       interested: 15,
       rating: 4.2,
+<<<<<<< HEAD
       img: propertyImg2
+=======
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 3,
@@ -41,7 +52,11 @@ const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
       gender: "male",
       interested: 6,
       rating: 4.3,
+<<<<<<< HEAD
       img: propertyImg3
+=======
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 4,
@@ -51,7 +66,11 @@ const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
       gender: "female",
       interested: 9,
       rating: 4.5,
+<<<<<<< HEAD
       img: propertyImg4
+=======
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 5,
@@ -61,7 +80,11 @@ const Hyderabad = ({ onViewPG, onHome, onSelectCity}) => {
       gender: "female",
       interested: 16,
       rating: 3.8,
+<<<<<<< HEAD
       img: propertyImg5
+=======
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     }
   ];
 

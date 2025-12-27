@@ -4,11 +4,14 @@ import { useRevealOnScroll } from "../../hooks/useRevealOnScroll";
 import { FaStar, FaStarHalfAlt, FaRegHeart, FaMale, FaFemale } from "react-icons/fa";
 import Filter from "./Filter";
 
+<<<<<<< HEAD
 import propertyImg1 from "../../assets/img/properties/1/1d4f0757fdb86d5f.jpg";
 import propertyImg2 from "../../assets/img/properties/2/1dcfc57947b5c712.jpg";
 import propertyImg3 from "../../assets/img/properties/1/46ebbb537aa9fb0a.jpg";
 import propertyImg4 from "../../assets/img/properties/2/1dcfc57947b5c712.jpg";
 import propertyImg5 from "../../assets/img/properties/1/46ebbb537aa9fb0a.jpg";
+=======
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
 
 const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
   const pgList = [
@@ -20,7 +23,11 @@ const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
       gender: "female",
       interested: 12,
       rating: 4.2,
+<<<<<<< HEAD
       img: propertyImg1,
+=======
+      img: "img/properties/1/1d4f0757fdb86d5f.jpg",
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 2,
@@ -30,7 +37,11 @@ const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
       gender: "male",
       interested: 18,
       rating: 4.4,
+<<<<<<< HEAD
       img: propertyImg2
+=======
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 3,
@@ -40,7 +51,11 @@ const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
       gender: "female",
       interested: 6,
       rating: 4.6,
+<<<<<<< HEAD
       img: propertyImg3
+=======
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 4,
@@ -50,7 +65,11 @@ const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
       gender: "male",
       interested: 9,
       rating: 4.1,
+<<<<<<< HEAD
       img: propertyImg4
+=======
+      img: "/img/properties/2/1dcfc57947b5c712.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     },
     {
       id: 5,
@@ -60,7 +79,11 @@ const Mumbai = ({ onViewPG, onHome, onSelectCity }) => {
       gender: "male",
       interested: 5,
       rating: 3.9,
+<<<<<<< HEAD
       img: propertyImg5
+=======
+      img: "/img/properties/1/46ebbb537aa9fb0a.jpg"
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
     }
   ];
 

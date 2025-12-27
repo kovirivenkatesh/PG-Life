@@ -1,14 +1,21 @@
 import React from "react";
+<<<<<<< HEAD
 import delhi from "../../assets/img/delhi.png";
 import mumbai from "../../assets/img/mumbai.png";
 import hyderabad from "../../assets/img/hyderabad.png";
 import bangalore from "../../assets/img/bangalore.png";
+=======
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
 
 const MajorCities = ({ onCitySelect }) => {
   const cities = [
     { 
       name: "Delhi", 
+<<<<<<< HEAD
       src: delhi, 
+=======
+      src: "/img/delhi.png", 
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
       gradient: "from-amber-500 to-orange-600", 
       hoverGradient: "hover:from-amber-600 hover:to-orange-700",
       description: "India's Capital",
@@ -16,6 +23,7 @@ const MajorCities = ({ onCitySelect }) => {
     },
     { 
       name: "Mumbai", 
+<<<<<<< HEAD
       src: mumbai, 
       gradient: "from-blue-500 to-cyan-600", 
       hoverGradient: "hover:from-blue-600 hover:to-cyan-700",
@@ -28,6 +36,17 @@ const MajorCities = ({ onCitySelect }) => {
     { 
       name: "Hyderabad", 
       src: hyderabad, 
+=======
+      src: "/img/mumbai.png", 
+      gradient: "from-blue-500 to-cyan-600", 
+      hoverGradient: "hover:from-blue-600 hover:to-cyan-700",
+      description: "Financial Hub",
+      icon: "fa-building"
+    },
+    { 
+      name: "Hyderabad", 
+      src: "/img/hyderabad.png", 
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
       gradient: "from-emerald-500 to-teal-600", 
       hoverGradient: "hover:from-emerald-600 hover:to-teal-700",
       description: "City of Pearls",
@@ -35,7 +54,11 @@ const MajorCities = ({ onCitySelect }) => {
     },
     { 
       name: "Bangalore", 
+<<<<<<< HEAD
       src: bangalore, 
+=======
+      src: "/img/bangalore.png", 
+>>>>>>> 468d36f41adb50aae8fa3be699e3f857734d0563
       gradient: "from-purple-500 to-pink-600", 
       hoverGradient: "hover:from-purple-600 hover:to-pink-700",
       description: "Silicon Valley",
